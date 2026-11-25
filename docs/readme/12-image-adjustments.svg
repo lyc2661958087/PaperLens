@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title desc">
+  <title id="title">全图与局部图像调整 / Global and regional adjustments</title>
+  <desc id="desc">Choose the scope. Adjust the image. Compare the result.</desc>
+  <style>
+    text { font-family: system-ui, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #25382f }
+    .top { font-size: 25px; font-weight: 720 }
+    .label { font-size: 13px; fill: #557165 }
+    .heading { font-size: 17px; font-weight: 700 }
+    .detail { font-size: 15px }
+    .small { font-size: 13px; fill: #566960 }
+    .badge { font-size: 12px; fill: #2c634c; font-weight: 650 }
+    .step { font: 700 14px system-ui, sans-serif; fill: #28573f; text-anchor: middle }
+    .card { fill: #fff; stroke: #d5dfd7 }
+    .chip { fill: #e4efe6 }
+    .rule { fill: none; stroke: #e3eae4 }
+    .arrow { fill: none; stroke: #6a9a7e; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+  </style>
+  <rect x="1" y="1" width="1078" height="298" rx="18" fill="#f5f7f1" stroke="#d5dfd7"/>
+  <rect x="846" y="28" width="205" height="31" rx="15.5" fill="#e4efe6"/>
+    <text x="864" y="48" class="badge">操作示意 · WORKFLOW</text>
+    <text x="28" y="55" class="top">全图与局部图像调整</text>
+    <text x="29" y="81" class="label">Global and regional adjustments</text>
+    <rect x="28" y="113" width="322" height="156" rx="12" class="card"/>
+    <rect x="45" y="130" width="30" height="30" rx="7" class="chip"/>
+    <text x="60" y="151" class="step">1</text>
+    <text x="87" y="145" class="heading">选择调整范围</text>
+    <text x="87" y="166" class="label">Choose the scope</text>
+    <path d="M45 186 H333" class="rule"/>
+    <text x="45" y="218" class="detail">使用整图或框选区域</text>
+    <text x="45" y="242" class="small">Use the full image or select a region</text>
+    <path d="M355 189 h18 m-6 -6 6 6 -6 6" class="arrow"/>
+    <rect x="379" y="113" width="322" height="156" rx="12" class="card"/>
+    <rect x="396" y="130" width="30" height="30" rx="7" class="chip"/>
+    <text x="411" y="151" class="step">2</text>
+    <text x="438" y="145" class="heading">调节画面参数</text>
+    <text x="438" y="166" class="label">Adjust the image</text>
+    <path d="M396 186 H684" class="rule"/>
+    <text x="396" y="218" class="detail">亮度、饱和度、对比度或替色</text>
+    <text x="396" y="242" class="small">Brightness, saturation, contrast, or color</text>
+    <path d="M706 189 h18 m-6 -6 6 6 -6 6" class="arrow"/>
+    <rect x="730" y="113" width="322" height="156" rx="12" class="card"/>
+    <rect x="747" y="130" width="30" height="30" rx="7" class="chip"/>
+    <text x="762" y="151" class="step">3</text>
+    <text x="789" y="145" class="heading">查看调整效果</text>
+    <text x="789" y="166" class="label">Compare the result</text>
+    <path d="M747 186 H1035" class="rule"/>
+    <text x="747" y="218" class="detail">拖动滑块对照原图</text>
+    <text x="747" y="242" class="small">Drag the divider to compare</text>
+</svg>
